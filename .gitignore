@@ -1,0 +1,7 @@
+venv/
+.venv/
+env/
+plant_env/
+
+__pycache__/
+.ipynb_checkpoints/

@@ -1,0 +1,350 @@
+Crop recommendation #######################################################################################
+
+D:\Smart_crop_advisory_system\code\crop recommendation
+venv\Scripts\activate
+pip install -r requirements.txt
+uvicorn crop_api:app --reload --port 8000  or   python crop_api.py
+start index_crop.html
+
+now try to predict after running the uvicorn ( docs) : try a test 
+{
+  "N": 80,
+  "P": 40,
+  "K": 40,
+  "temperature": 25,
+  "humidity": 85,
+  "ph": 6.2,
+  "rainfall": 250
+}
+
+
+try this too :
+Great 👍 here are some **ready-made inputs** you can try on your website.
+
+---
+
+# ✅ Test Input 1 (Rice 🌾)
+
+```json
+N = 90
+P = 42
+K = 43
+temperature = 20
+humidity = 80
+ph = 6.5
+rainfall = 200
+```
+
+---
+
+# ✅ Test Input 2 (Maize 🌽)
+
+```json
+N = 60
+P = 55
+K = 44
+temperature = 26
+humidity = 65
+ph = 6.0
+rainfall = 100
+```
+
+---
+
+# ✅ Test Input 3 (Cotton 🌱)
+
+```json
+N = 120
+P = 40
+K = 20
+temperature = 30
+humidity = 50
+ph = 7.5
+rainfall = 80
+```
+
+---
+
+# ✅ Test Input 4 (Wheat 🌾)
+
+```json
+N = 70
+P = 50
+K = 40
+temperature = 15
+humidity = 60
+ph = 6.8
+rainfall = 50
+```
+
+---
+
+# ✅ Test Input 5 (Sugarcane 🍬)
+
+```json
+N = 100
+P = 50
+K = 50
+temperature = 28
+humidity = 85
+ph = 7.0
+rainfall = 250
+```
+
+
+(requirements.txt)
+annotated-doc==0.0.4
+annotated-types==0.7.0
+anyio==4.12.0
+argon2-cffi==25.1.0
+argon2-cffi-bindings==25.1.0
+arrow==1.4.0
+asttokens==3.0.1
+async-lru==2.0.5
+attrs==25.4.0
+babel==2.17.0
+beautifulsoup4==4.14.3
+bleach==6.3.0
+certifi==2025.11.12
+cffi==2.0.0
+charset-normalizer==3.4.4
+click==8.3.1
+colorama==0.4.6
+comm==0.2.3
+contourpy==1.3.2
+cycler==0.12.1
+debugpy==1.8.19
+decorator==5.2.1
+defusedxml==0.7.1
+executing==2.2.1
+fastapi==0.126.0
+fastjsonschema==2.21.2
+fonttools==4.61.1
+fqdn==1.5.1
+h11==0.16.0
+httpcore==1.0.9
+httpx==0.28.1
+idna==3.11
+ipykernel==7.1.0
+ipython==8.12.3
+ipython_pygments_lexers==1.1.1
+ipywidgets==8.1.8
+isoduration==20.11.0
+jedi==0.19.2
+Jinja2==3.1.6
+joblib==1.5.3
+json5==0.12.1
+jsonpointer==3.0.0
+jsonschema==4.25.1
+jsonschema-specifications==2025.9.1
+jupyter==1.1.1
+jupyter-console==6.6.3
+jupyter-events==0.12.0
+jupyter-lsp==2.3.0
+jupyter_client==8.7.0
+jupyter_core==5.9.1
+jupyter_server==2.17.0
+jupyter_server_terminals==0.5.3
+jupyterlab==4.5.1
+jupyterlab_pygments==0.3.0
+jupyterlab_server==2.28.0
+jupyterlab_widgets==3.0.16
+kiwisolver==1.4.9
+lark==1.3.1
+MarkupSafe==3.0.3
+matplotlib==3.10.8
+matplotlib-inline==0.2.1
+mistune==3.1.4
+nbclient==0.10.3
+nbconvert==7.16.6
+nbformat==5.10.4
+nest-asyncio==1.6.0
+notebook==7.5.1
+notebook_shim==0.2.4
+numpy==1.26.4
+packaging==25.0
+pandas==2.3.3
+pandocfilters==1.5.1
+parso==0.8.5
+pillow==12.0.0
+platformdirs==4.5.1
+prometheus_client==0.23.1
+prompt_toolkit==3.0.52
+psutil==7.1.3
+pure_eval==0.2.3
+pycparser==2.23
+pydantic==2.12.5
+pydantic_core==2.41.5
+Pygments==2.19.2
+pyparsing==3.2.5
+python-dateutil==2.9.0.post0
+python-json-logger==4.0.0
+pytz==2025.2
+pywinpty==3.0.2
+PyYAML==6.0.3
+pyzmq==27.1.0
+referencing==0.37.0
+requests==2.32.5
+rfc3339-validator==0.1.4
+rfc3986-validator==0.1.1
+rfc3987-syntax==1.1.0
+rpds-py==0.30.0
+scikit-learn==1.3.2
+scipy==1.10.1
+seaborn==0.13.2
+Send2Trash==1.8.3
+setuptools==80.9.0
+six==1.17.0
+soupsieve==2.8.1
+stack-data==0.6.3
+starlette==0.50.0
+terminado==0.18.1
+threadpoolctl==3.6.0
+tinycss2==1.4.0
+tornado==6.5.4
+traitlets==5.14.3
+typing-inspection==0.4.2
+typing_extensions==4.15.0
+tzdata==2025.3
+uri-template==1.3.0
+urllib3==2.6.2
+uvicorn==0.38.0
+wcwidth==0.2.14
+webcolors==25.10.0
+webencodings==0.5.1
+websocket-client==1.9.0
+widgetsnbextension==4.0.15
+xgboost==3.1.2
+
+
+
+
+
+
+ALWAYS RUN THIS FROM ROOT (Smart_crop_advisory_system):###################################################
+git add -A && git commit -m "update"
+and reload the window.
+
+
+
+
+
+
+
+Diesease Detection #######################################################################################
+
+cd code 
+cd "disease detection"
+pip install -r requirements.txt
+python -m uvicorn disease_api:app --reload --port 8001
+start index_disease.html
+
+Now Upload the image by downloading from the google :
+### 🌿 Option 1 (Best)
+tomato leaf early blight disease
+
+### 🌿 Option 2
+potato leaf disease spots
+
+### 🌿 Option 3
+plant leaf disease brown spots close up
+
+
+### 🌿 Option 4 (Healthy vs Diseased)
+healthy vs diseased plant leaves dataset
+
+* Choose **clear leaf image (close-up)**
+
+
+(requirements.txt)
+absl-py==2.3.1
+annotated-types==0.7.0
+anyio==4.12.0
+astunparse==1.6.3
+cachetools==6.2.4
+certifi==2025.11.12
+charset-normalizer==3.4.4
+click==8.3.1
+colorama==0.4.6
+exceptiongroup==1.3.1
+fastapi==0.109.2
+flatbuffers==25.12.19
+gast==0.4.0
+google-auth==2.45.0
+google-auth-oauthlib==0.4.6
+google-pasta==0.2.0
+grpcio==1.76.0
+h11==0.16.0
+h5py==3.15.1
+httptools==0.7.1
+idna==3.11
+keras==2.10.0
+Keras-Preprocessing==1.1.2
+libclang==18.1.1
+Markdown==3.10
+MarkupSafe==3.0.3
+numpy==1.24.3
+oauthlib==3.3.1
+opt_einsum==3.4.0
+packaging==25.0
+pillow==10.2.0
+protobuf==3.19.6
+pyasn1==0.6.1
+pyasn1_modules==0.4.2
+pydantic==2.12.5
+pydantic_core==2.41.5
+python-dotenv==1.2.1
+python-multipart==0.0.9
+PyYAML==6.0.3
+requests==2.32.5
+requests-oauthlib==2.0.0
+rsa==4.9.1
+six==1.17.0
+starlette==0.36.3
+tensorboard==2.10.1
+tensorboard-data-server==0.6.1
+tensorboard-plugin-wit==1.8.1
+tensorflow==2.10.1
+tensorflow-estimator==2.10.0
+tensorflow-io-gcs-filesystem==0.31.0
+termcolor==3.2.0
+typing-inspection==0.4.2
+typing_extensions==4.15.0
+urllib3==2.6.2
+uvicorn==0.27.1
+watchfiles==1.1.1
+websockets==15.0.1
+Werkzeug==3.1.4
+wrapt==2.0.1
+
+
+
+
+
+
+Fertilizer Recommendation #######################################################################################
+
+
+cd code 
+cd "fertilizer recommendation"
+pip install -r requirements.txt
+python fertilizer_api.py
+start index_disease.html
+
+
+
+{
+  "Temperature": 26,
+  "Humidity": 50,
+  "Moisture": 40,
+  "Rainfall": 100,
+  "PH": 6.5,
+  "Soil_Type": "Loamy Soil",
+  "Crop_Type": "Rice",
+  "Nitrogen": 25,
+  "Potassium": 20,
+  "Phosphorous": 15,
+  "Carbon": 1.0
+}
+
+
